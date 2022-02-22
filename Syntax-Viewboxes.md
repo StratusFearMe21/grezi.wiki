@@ -32,7 +32,7 @@ Now, we have a list of constraints. These tell grezi how we want our box to be s
 - `1:2` > Ratios
 - `960+` > Maximum length
 - `960-` > Minimum length
-` `960` > Fixed length
+- `960` > Fixed length
 
 All the constraints are separated by commas.
 
