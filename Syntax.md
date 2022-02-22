@@ -45,7 +45,7 @@ All the constraints are separated by commas.
 
 Finally, we end our viewbox with a right square bracket and a semicolon.
 
-### Examples
+## Examples
 
 Here are some example viewboxes, and the layouts they would produce
 ```
