@@ -4,3 +4,79 @@ The grezi syntax is made up of 3 components
 - Slides
 
 These 3 concepts combine together to make up a very cool looking and lively slideshow
+
+# Viewboxes
+
+## Syntax
+
+Viewboxes allow grezi to compute the alignment of objects on screen automatically, they describe the method in which you want to split a large area, into multiple smaller areas, in which objects and other viewboxes can go, using constraints. This is how to make one
+```
+HalfAndHalf: Size[0] ^
+    1:2,
+    1:2,
+];
+```
+The first bit of syntax, `HalfAndHalf`, is the name of the Viewbox. We can use this name to reference it in other viewboxes, or later in our slides.
+
+Next is the area in which the viewbox is split. You can either have viewboxes inside of viewboxes by referencing another viewbox's name, or you can split the full screen using the viewbox by specifying `Size` instead.
+
+Next to this name, we have the sub-box that we want our viewbox to split on. For example, in the example above, these would be our sub boxes
+```
+ --------------
+|              |
+|       0      |
+ --------------
+ --------------
+|              |
+|       1      |
+ --------------
+```
+`Size` always has one sub box on index `0`
+
+After this index, we have the direction that we want our viewbox to split. `^` or `_` splits our viewboxes vertically, while `>` or `<` split our viewbox horizontally. For sub boxes, horizontal splitting increases the sub box's index to the right, and down for vertical splitting.
+
+Now, we have a list of constraints. These tell grezi how we want our box to be split. the are multiple different constraints you can use
+
+- `50%` > Percentages
+- `1:2` > Ratios
+- `960+` > Maximum length
+- `960-` > Minimum length
+- `960` > Fixed length
+
+All the constraints are separated by commas.
+
+Finally, we end our viewbox with a right square bracket and a semicolon.
+
+## Examples
+
+Here are some example viewboxes, and the layouts they would produce
+```
+TwoAndOneThird: Size[0] >
+    1:3,
+    2:3,
+];
+```
+```
+ ---  ------
+| 0 ||  1   |
+|   ||      |
+ ---  ------
+```
+```
+TwoAndOneThird: Size[0] >
+    1:3,
+    2:3,
+];
+
+HalfInside: TwoAndOneThird[1] ^
+    1:2,
+    1:2,
+];
+```
+```
+ ---  ------
+|   ||   0  |
+| 0 ||------| <- 1
+|   ||   1  |
+ ---  ------
+```
