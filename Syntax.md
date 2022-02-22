@@ -1,4 +1,3 @@
-# Synatx
 The grezi syntax is made up of 3 components
 - Viewboxes
 - Objects
