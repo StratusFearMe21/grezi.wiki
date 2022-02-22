@@ -7,8 +7,6 @@ These 3 concepts combine together to make up a very cool looking and lively slid
 
 # Viewboxes
 
-## Syntax
-
 Viewboxes allow grezi to compute the alignment of objects on screen automatically, they describe the method in which you want to split a large area, into multiple smaller areas, in which objects and other viewboxes can go, using constraints. This is how to make one
 ```
 HalfAndHalf: Size[0] ^
