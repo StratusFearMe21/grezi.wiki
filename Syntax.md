@@ -78,3 +78,41 @@ HalfInside: TwoAndOneThird[1] ^
 |   ||   1  |
  ---  ------
 ```
+
+# Objects
+
+Objects decide how grezi moves text and images between slides. You can create one like this
+
+```
+Title: Header(
+    value: "Grezi!",
+);
+```
+
+First we have the name of the object, then we have the object's type, then we have the keys and values of the object, encapsulated in parentheses and separated by commas. There are currently 3 types of objects so far
+
+- Headers (`Header`)
+- Paragraphs (`Paragraph`)
+- Images (`Image`)
+
+Headers and paragraphs must have a `value` while images must have a `path`. Headers and paragraphs can also have `font_size` and `font_family`.
+
+# Slides
+
+Slides decide the path of which objects move one screen and also which objects are on screen. This is a slide
+
+```
+{
+    Title: HalfAndHalf[0];^^..,
+};
+```
+Slide are lists of objects and their movement paths, separated by commas and delimited by curly brackets. An item in this list contains the name of an object, the name of a viewbox, a sub box inside that viewbox, and a path to travel between viewbox's,
+
+a path is made up of 4 charecters which describe the sides of a viewbox, here are some examples
+
+- `....` > Center center to center center
+- `^<^>` > Top left to top right
+- `__..` > Bottom center to center center
+- `^^..` > Top center to center center
+
+The first 2 characters describe a position on the viewbox the object was last, and the last 2 characters describe a position of the viewbox that the object is going.
