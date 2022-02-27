@@ -115,4 +115,4 @@ a path is made up of 4 charecters which describe the sides of a viewbox, here ar
 - `__..` > Bottom center to center center
 - `^^..` > Top center to center center
 
-The first 2 characters describe a position on the viewbox the object was last, and the last 2 characters describe a position of the viewbox that the object is going.
+The first 2 characters describe a position on the viewbox the object was last, and the last 2 characters describe a position of the viewbox that the object is going. Line up strings can omitted if the object is already on screen.
