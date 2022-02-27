@@ -103,7 +103,7 @@ Slides decide the path of which objects move one screen and also which objects a
 
 ```
 {
-    Title: HalfAndHalf[0];^^..,
+    Title: HalfAndHalf[0]^^..,
 };
 ```
 Slide are lists of objects and their movement paths, separated by commas and delimited by curly brackets. An item in this list contains the name of an object, the name of a viewbox, a sub box inside that viewbox, and a path to travel between viewbox's,
