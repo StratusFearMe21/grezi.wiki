@@ -104,7 +104,7 @@ Slides decide the path of which objects move one screen and also which objects a
 ```
 {
     Title: HalfAndHalf[0]^^..,
-};
+}[];
 ```
 Slide are lists of objects and their movement paths, separated by commas and delimited by curly brackets. An item in this list contains the name of an object, the name of a viewbox, a sub box inside that viewbox, and a path to travel between viewbox's,
 
@@ -116,3 +116,20 @@ a path is made up of 4 charecters which describe the sides of a viewbox, here ar
 - `^^..` > Top center to center center
 
 The first 2 characters describe a position on the viewbox the object was last, and the last 2 characters describe a position of the viewbox that the object is going. Line up strings can omitted if the object is already on screen.
+```
+{
+    Title: HalfAndHalf[0]^^..,
+}[];
+
+{
+    Title: HalfAndHalf[1],
+}[];
+```
+Slides can also contain audio by adding the `Play()` function inside the brackets
+```
+{
+    Title: HalfAndHalf[1],
+}[
+    Play("sound.ogg"),
+];
+```
