@@ -33,7 +33,7 @@ Next to this name, we have the sub-box that we want our viewbox to split on. For
 
 After this index, we have the direction that we want our viewbox to split. `^` or `_` splits our viewboxes vertically, while `>` or `<` split our viewbox horizontally. For sub boxes, horizontal splitting increases the sub box's index to the right, and down for vertical splitting.
 
-Now, we have a list of constraints. These tell grezi how we want our box to be split. the are multiple different constraints you can use
+Now, we have a list of constraints. These tell grezi how we want our box to be split. there are multiple different constraints you can use
 
 - `50%` > Percentages
 - `1:2` > Ratios
