@@ -133,3 +133,4 @@ Slides can also contain audio by adding the `Play()` function inside the bracket
     Play("sound.ogg"),
 ];
 ```
+Audio is still in beta though so it might be slower on certain systems.
